@@ -1,177 +1,54 @@
 # Govind Rajput
 
-**Data Engineer | Cloud & Lakehouse Architecture | Azure Databricks | Microsoft Fabric | PySpark | SQL | Delta Lake**
+**Data Engineer | Azure Databricks · Microsoft Fabric · PySpark · SQL · Delta Lake**
 
-## About Me
+I build reliable cloud data platforms that turn raw data into trusted, analytics-ready datasets. My work spans ingestion, transformation, dimensional modelling, data quality, governance and controlled deployments.
 
-I am a UK-based Data Engineer focused on designing, developing and maintaining scalable, reliable and governed cloud data platforms.
+[LinkedIn](https://www.linkedin.com/in/govindrajput/) · [Data engineering portfolio](https://govind-rajput-data-engin-2pwxgw4.gamma.site)
 
-Currently, I work as a Data Engineer at Quantix IT, developing production-grade lakehouse solutions using Azure Databricks, PySpark, SQL and Delta Lake. My experience covers the end-to-end data lifecycle, from source integration and ingestion to transformation, data quality, governance and analytics delivery.
+## Selected projects
 
-My professional background combines data engineering, cloud architecture, business intelligence and data analytics, with a strong focus on building maintainable data solutions that support business decision-making.
+| Project | Engineering focus | Evidence |
+| --- | --- | --- |
+| [Companies House counter-fraud ingestion](https://github.com/Govind8950/companies-house-counter-fraud-ingestion/tree/dev) | REST APIs, PySpark, Delta Lake, Medallion architecture, Unity Catalog | 60/60 staging API loads across 20 companies; 59,907 filing records and 1,239 officer appointment records. |
+| [E-commerce lakehouse and data warehouse](https://github.com/Govind8950/etl-ecommerce-analytics/tree/dev) | Metadata-driven ingestion, incremental Delta MERGE, Kimball star schema, Spark SQL | Sample-data optimisation exercises: SQL execution time 746 → 449 ms; PySpark median 856.48 → 756.89 ms. All 10 comparable results matched. |
+| [On-premises to Azure migration](https://github.com/Govind8950/synapse-project) | Azure Data Factory, ADLS Gen2, Databricks, Azure Synapse Analytics | Parameterised ingestion, incremental loading, raw-data history and dimensional models. |
+| Microsoft Fabric — Wide World Importers | OneLake, lakehouse, PySpark, Delta tables, SCD Type 2, Power BI | Source-to-report portfolio case study with curated Sales, Purchasing and Inventory datasets. See [LinkedIn projects](https://www.linkedin.com/in/govindrajput/details/projects/). |
 
-I hold an MSc in Data Analytics (Merit) from De Montfort University, United Kingdom.
+The Companies House project surfaces records for human review, not findings of fraud. Performance figures are reproducible sample-data observations, not production-scale claims: SQL was measured once per version; PySpark used three runs per version.
 
-## Technical Skills
+## Technical skills
 
-| Category | Technologies and Practices |
+| Area | Technologies and practices |
 | --- | --- |
-| Programming & Data Processing | Python, SQL, PySpark, Apache Spark, Pandas |
-| Cloud Platforms | Microsoft Azure, AWS |
-| Data Platforms | Azure Databricks, Microsoft Fabric, Delta Lake |
-| Data Engineering | ETL/ELT, Data Ingestion, Data Transformation, Incremental Processing, Data Pipelines |
-| Data Integration & Orchestration | Azure Data Factory, Databricks Workflows, REST APIs, Azure Logic Apps |
-| Lakehouse Architecture | Medallion Architecture, Bronze/Silver/Gold Layers, Delta MERGE |
-| Data Modelling | Kimball Dimensional Modelling, Star Schema, Fact Tables, Dimension Tables, Semantic Models |
-| Data Governance & Security | Unity Catalog, Data Contracts, RBAC, ABAC, Row-Level Security, Least-Privilege Access |
-| Data Quality & Reliability | Schema Validation, Data Reconciliation, Automated Quality Checks, Metadata-Driven Monitoring, Rollback and Recovery |
-| DevOps & DataOps | Azure DevOps, Azure Pipelines, GitHub, CI/CD, Databricks Asset Bundles |
-| Business Intelligence | Power BI, DAX, Power Query, SSRS, KPI Reporting, Self-Service Analytics |
-| Data Analytics | Statistical Analysis, Data Visualisation, Operational Analytics |
-| Performance Optimisation | SQL Optimisation, Partitioning, Incremental Loading, Pushdown Techniques |
+| Programming and processing | Python, SQL, PySpark, Apache Spark, Spark SQL |
+| Cloud data platforms | Microsoft Azure, Azure Databricks, Microsoft Fabric, ADLS Gen2, OneLake |
+| Ingestion and orchestration | Azure Data Factory (ADF), Databricks Workflows, REST APIs, ETL/ELT, metadata-driven pipelines, incremental loading |
+| Lakehouse and modelling | Delta Lake, Medallion architecture, Delta MERGE, Kimball modelling, star schemas, SCD Types 1 and 2 |
+| Data quality and governance | Unity Catalog, data contracts, schema validation, reconciliation, access controls, monitoring and recovery |
+| Deployment and data operations | Git, Azure DevOps, Databricks Asset Bundles, CI/CD, environment-specific deployment |
+| Analytics delivery | Power BI, semantic models, Power Query, DAX and KPI reporting |
 
-## Professional Experience
+## Professional experience
 
-| Role | Organisation | Period |
-| --- | --- | --- |
-| Data Engineer | Quantix IT, UK | September 2025 – Present |
-| Data Engineer | Riva Data, UK | November 2024 – September 2025 |
-| Data Analyst – Catalogue Specialist | Solv, India | December 2023 – October 2024 |
+**Data Engineer · Quantix IT** | September 2025 – Present  
+Azure Databricks lakehouse, 14 single- and cross-domain data products, metadata-driven pipelines integrating 34+ tables from four source systems, Delta MERGE, Unity Catalog governance and controlled CI/CD across development, QA and production. Evaluated Microsoft Fabric and Azure Databricks against business requirements.
 
-## Selected Professional Projects and Initiatives
+**Data Engineer · Riva Data** | November 2024 – September 2025  
+Cloud data integration, REST APIs, PySpark and SQL transformations, incremental processing, dimensional modelling, validation and curated reporting datasets.
 
-The following highlights represent selected work from my professional experience.
+**Data Analyst – Catalogue Specialist · Solv** | December 2023 – October 2024  
+Power BI, DAX, Power Query and SQL reporting, KPI definitions, trend analysis and source-to-report reconciliation.
 
-### 1. Enterprise Azure Databricks Lakehouse
+## Education and professional development
 
-**Technologies:** Azure Databricks, PySpark, SQL, Delta Lake, Medallion Architecture
+- MSc Data Analytics, De Montfort University, 2025. Solar output forecasting research using Python, XGBoost, SHAP and LIME.
+- MBA, Information Technology and Marketing, Kurukshetra University, 2023.
+- Bachelor of Computer Applications (BCA), J.K. Institute of Management Technology, 2020.
+- Databricks Academy Accreditation – Databricks Fundamentals.
 
-- Designed and developed lakehouse solutions across Bronze, Silver and Gold layers.
-- Delivered 10 single-domain and 4 cross-domain data products supporting 2,000+ daily users.
-- Developed modular, parameterised Databricks workflows processing 34+ tables from 4 enterprise source systems.
-- Implemented incremental and merge-based processing to reduce unnecessary full-table reprocessing.
-- Developed analytics-ready datasets supporting enterprise reporting and self-service analytics.
+## Current areas of focus
 
-### 2. Microsoft Fabric and Azure Databricks Platform Evaluation
+Production data platform reliability, SQL and Spark performance optimisation, incremental ingestion, lakehouse architecture, governance and repeatable deployment.
 
-**Technologies:** Microsoft Fabric, Azure Databricks
-
-- Led the technical evaluation of Microsoft Fabric and Azure Databricks.
-- Presented platform recommendations to senior leadership.
-- Developed client-facing proofs of concept (POCs) and minimum viable products (MVPs).
-- Demonstrated practical data and AI solutions against business requirements.
-
-### 3. Data Pipeline Performance and Production Reliability
-
-**Technologies:** PySpark, SQL, Delta Lake, Databricks Workflows
-
-- Optimised 100+ SQL queries, improving query performance by 40%.
-- Reduced pipeline failures by approximately 20% through metadata-driven monitoring and automated recovery.
-- Reduced pipeline runtime by 25% through partitioning, incremental processing and pushdown techniques.
-- Developed reusable Python and PySpark utilities for validation, logging and transformation.
-- Automated business-as-usual activities, saving 6+ hours per week.
-
-### 4. Data Governance, Security and Quality
-
-**Technologies:** Unity Catalog, SQL, PySpark, RBAC, ABAC, Row-Level Security
-
-- Developed data contracts documenting expected schemas, business rules and ownership.
-- Designed role-based and attribute-based access controls across analytical datasets.
-- Implemented least-privilege access principles.
-- Developed automated data-quality checks covering null values, duplicates, schema validation and business rules.
-- Implemented data reconciliation processes to improve confidence in published datasets.
-
-### 5. CI/CD and DataOps Automation
-
-**Technologies:** Azure DevOps, Azure Pipelines, GitHub, Databricks Asset Bundles
-
-- Implemented automated deployment pipelines across DEV, QA and PROD environments.
-- Developed environment-specific configurations for Databricks workflows.
-- Incorporated rollback, rerun and recovery practices into DataOps workflows.
-- Improved deployment consistency and production resilience through automation.
-
-### 6. Enterprise Data Integration and Dimensional Modelling
-
-**Technologies:** Azure, AWS, Databricks, Microsoft Fabric, REST APIs, Azure Logic Apps, SQL
-
-- Developed end-to-end ETL/ELT solutions covering ingestion, transformation, validation and publishing.
-- Integrated enterprise applications and APIs into cloud data platforms.
-- Designed Kimball-style dimensional models using fact tables, dimension tables and star schema patterns.
-- Developed reusable transformation and validation utilities to reduce duplication across data pipelines.
-- Delivered analytics-ready data products supporting business intelligence and reporting.
-
-### 7. Business Intelligence and Operational Analytics
-
-**Technologies:** Power BI, DAX, Power Query, SQL, SSRS, Python, Pandas
-
-- Developed 20+ Power BI dashboards across 5 departments.
-- Reduced reporting turnaround by approximately 30%.
-- Designed reusable semantic models, measures and governed KPI definitions.
-- Developed SSRS reporting solutions for attendance, compliance and operational monitoring.
-- Applied statistical analysis to identify trends, patterns and operational inefficiencies.
-- Developed dashboard validation and reconciliation processes to improve reporting accuracy.
-
-<!-- Add public repository links when available and authorised for sharing.
-The projects above describe professional experience, not publicly available GitHub repositories. -->
-
-## Education
-
-| Qualification | Institution | Year |
-| --- | --- | --- |
-| MSc Data Analytics – Merit | De Montfort University, United Kingdom | 2025 |
-| MBA – Information Technology and Marketing | Kurukshetra University, India | 2023 |
-| Bachelor of Computer Application (BCA) | J.K. Institute of Management Technology, India | 2020 |
-
-## Certifications and Professional Development
-
-### Completed
-
-- Academy Accreditation – Databricks Fundamentals
-
-### In Progress
-
-- Microsoft Certified: Fabric Data Engineer Associate (DP-700)
-- Databricks Certified Data Engineer Associate
-
-## Professional Interests
-
-- Cloud data engineering and scalable data platforms
-- Azure Databricks and Microsoft Fabric architecture
-- Enterprise lakehouse and Medallion Architecture
-- Production ETL/ELT pipeline development
-- Metadata-driven monitoring and automation
-- Data governance, security and data contracts
-- Data quality and production platform reliability
-- SQL and Apache Spark performance optimisation
-- CI/CD automation and DataOps engineering
-- Dimensional modelling and analytics engineering
-- Governed self-service business intelligence
-
-I am particularly interested in applying data engineering and cloud platform solutions within financial services, data consultancy and growth-stage technology organisations.
-
-## Current Professional Focus
-
-My current professional focus includes developing reliable cloud data platforms, improving production pipeline performance, strengthening data governance and automating data engineering workflows.
-
-I am also working towards further professional certifications in Microsoft Fabric and Databricks.
-
-## Professional Opportunities
-
-Open to UK-based opportunities in:
-
-- Data Engineering
-- Azure Data Engineering
-- Cloud Data Engineering
-- Analytics Engineering
-- Data Platform Engineering
-
-Interested in remote and hybrid working environments.
-
-## Connect With Me
-
-- [LinkedIn](https://www.linkedin.com/in/govindrajput)
-- [YouTube](https://www.youtube.com/channel/UCSTHBPa62IuUuck8142ZPJA)
-
----
-
-**Professional focus:** Building scalable, reliable and governed data platforms that transform enterprise data into trusted, analytics-ready data products.
+My repositories are organised around practical engineering decisions, reproducible examples and clear documentation.
