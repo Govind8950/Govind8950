@@ -2,27 +2,39 @@
 
 # Govind Rajput
 
-### Data Engineer | Cloud Data Platforms
+### Data Engineer | Azure Databricks & Microsoft Fabric
 
-**Azure Databricks · Microsoft Fabric · Python · PySpark · SQL · Delta Lake · ADF**
+Reliable cloud data platforms, incremental pipelines, governed data products and analytics-ready datasets.
+
+![Databricks](https://img.shields.io/badge/Databricks-334E59?style=flat-square&logo=databricks&logoColor=white) ![Microsoft Fabric](https://img.shields.io/badge/Microsoft%20Fabric-47776B?style=flat-square) ![Python](https://img.shields.io/badge/Python-334E59?style=flat-square&logo=python&logoColor=white) ![Apache Spark](https://img.shields.io/badge/Apache%20Spark-8D6550?style=flat-square&logo=apachespark&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-47776B?style=flat-square)
+
+**PySpark · Delta Lake · Azure Data Factory · Data Modelling · Governance · CI/CD**
 
 [LinkedIn](https://www.linkedin.com/in/govindrajput/) · [Data Engineering Portfolio](https://govind-rajput-data-engin-2pwxgw4.gamma.site/)
 
-<img src="assets/architecture-motion.gif" alt="Animated engineering architecture showing source ingestion, Bronze raw records, Silver validation, Gold dimensional modelling, and SQL / Power BI consumption with a governance and quality control plane." width="100%">
-
 </div>
+
+## Engineering at a glance
+
+**Quantix IT — Data Engineer**
+
+| Data products | Integrated tables | Source systems |
+| :---: | :---: | :---: |
+| **14** | **34+** | **4** |
+
+**Start here:** [Companies House ingestion](https://github.com/Govind8950/companies-house-counter-fraud-ingestion/tree/dev) · [Retail lakehouse](https://github.com/Govind8950/etl-ecommerce-analytics/tree/dev) · [Azure migration](https://github.com/Govind8950/synapse-project)
+
+<img src="assets/architecture-motion.gif" alt="Animated engineering architecture showing source ingestion, Bronze raw records, Silver validation, Gold dimensional modelling, and SQL / Power BI consumption with a governance and quality control plane." width="100%">
 
 ## About
 
-I build and support reliable cloud data platforms using Azure Databricks, Microsoft Fabric, Python, PySpark and SQL. My work spans metadata-driven ETL/ELT, incremental ingestion, dimensional modelling, data quality, governance and controlled deployments.
-
-At Quantix IT, I work on an Azure lakehouse integrating **34+ tables** from **four source systems** and supporting **14 data products**. I also evaluated Microsoft Fabric against Azure Databricks and presented the platform recommendation.
+I build and support reliable cloud data platforms using Azure Databricks, Microsoft Fabric, Python, PySpark and SQL. My work spans metadata-driven ETL/ELT, incremental ingestion, dimensional modelling, data quality, governance and controlled deployments. I have also evaluated Microsoft Fabric against Azure Databricks and presented the platform recommendation.
 
 ## Selected portfolio evidence
 
 <img src="assets/benchmark-motion.gif" alt="Companies House: 60 API loads across 20 companies and 59,907 filings. Databricks retail lakehouse: 39.8% initial SQL elapsed-time reduction and 11.63% median PySpark elapsed-time reduction in sample-data tests." width="100%">
 
-| Case study | Focus | Evidence from my LinkedIn profile |
+| Case study | Focus | Verified portfolio evidence |
 | --- | --- | --- |
 | [Companies House API ingestion](https://github.com/Govind8950/companies-house-counter-fraud-ingestion/tree/dev) | PySpark, Delta Lake, API ingestion | Validated 60 API loads across 20 companies and processed 59,907 filings. |
 | [Databricks retail lakehouse](https://github.com/Govind8950/etl-ecommerce-analytics/tree/dev) | SQL and PySpark optimisation | Reduced initial SQL execution time by 39.8% and median PySpark elapsed time by 11.63%; all comparable top-ten results matched. |
@@ -87,4 +99,3 @@ The performance figures above are sample-data portfolio tests, not production-sc
 [LinkedIn](https://www.linkedin.com/in/govindrajput/) · [Portfolio](https://govind-rajput-data-engin-2pwxgw4.gamma.site/)
 
 </div>
-
