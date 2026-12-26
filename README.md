@@ -1,54 +1,90 @@
+<div align="center">
+
 # Govind Rajput
 
-**Data Engineer | Azure Databricks · Microsoft Fabric · PySpark · SQL · Delta Lake**
+### Data Engineer | Cloud Data Platforms
 
-I build reliable cloud data platforms that turn raw data into trusted, analytics-ready datasets. My work spans ingestion, transformation, dimensional modelling, data quality, governance and controlled deployments.
+**Azure Databricks · Microsoft Fabric · Python · PySpark · SQL · Delta Lake · ADF**
 
-[LinkedIn](https://www.linkedin.com/in/govindrajput/) · [Data engineering portfolio](https://govind-rajput-data-engin-2pwxgw4.gamma.site)
+[LinkedIn](https://www.linkedin.com/in/govindrajput/) · [Data Engineering Portfolio](https://govind-rajput-data-engin-2pwxgw4.gamma.site/)
 
-## Selected projects
+<img src="assets/architecture-motion.gif" alt="Animated engineering architecture showing source ingestion, Bronze raw records, Silver validation, Gold dimensional modelling, and SQL / Power BI consumption with a governance and quality control plane." width="100%">
 
-| Project | Engineering focus | Evidence |
+</div>
+
+## About
+
+I build and support reliable cloud data platforms using Azure Databricks, Microsoft Fabric, Python, PySpark and SQL. My work spans metadata-driven ETL/ELT, incremental ingestion, dimensional modelling, data quality, governance and controlled deployments.
+
+At Quantix IT, I work on an Azure lakehouse integrating **34+ tables** from **four source systems** and supporting **14 data products**. I also evaluated Microsoft Fabric against Azure Databricks and presented the platform recommendation.
+
+## Selected portfolio evidence
+
+<img src="assets/benchmark-motion.gif" alt="Companies House: 60 API loads across 20 companies and 59,907 filings. Databricks retail lakehouse: 39.8% initial SQL elapsed-time reduction and 11.63% median PySpark elapsed-time reduction in sample-data tests." width="100%">
+
+| Case study | Focus | Evidence from my LinkedIn profile |
 | --- | --- | --- |
-| [Companies House counter-fraud ingestion](https://github.com/Govind8950/companies-house-counter-fraud-ingestion/tree/dev) | REST APIs, PySpark, Delta Lake, Medallion architecture, Unity Catalog | 60/60 staging API loads across 20 companies; 59,907 filing records and 1,239 officer appointment records. |
-| [E-commerce lakehouse and data warehouse](https://github.com/Govind8950/etl-ecommerce-analytics/tree/dev) | Metadata-driven ingestion, incremental Delta MERGE, Kimball star schema, Spark SQL | Sample-data optimisation exercises: SQL execution time 746 → 449 ms; PySpark median 856.48 → 756.89 ms. All 10 comparable results matched. |
-| [On-premises to Azure migration](https://github.com/Govind8950/synapse-project) | Azure Data Factory, ADLS Gen2, Databricks, Azure Synapse Analytics | Parameterised ingestion, incremental loading, raw-data history and dimensional models. |
-| Microsoft Fabric — Wide World Importers | OneLake, lakehouse, PySpark, Delta tables, SCD Type 2, Power BI | Source-to-report portfolio case study with curated Sales, Purchasing and Inventory datasets. See [LinkedIn projects](https://www.linkedin.com/in/govindrajput/details/projects/). |
+| [Companies House API ingestion](https://github.com/Govind8950/companies-house-counter-fraud-ingestion/tree/dev) | PySpark, Delta Lake, API ingestion | Validated 60 API loads across 20 companies and processed 59,907 filings. |
+| [Databricks retail lakehouse](https://github.com/Govind8950/etl-ecommerce-analytics/tree/dev) | SQL and PySpark optimisation | Reduced initial SQL execution time by 39.8% and median PySpark elapsed time by 11.63%; all comparable top-ten results matched. |
+| [Azure migration](https://github.com/Govind8950/synapse-project) | End-to-end lakehouse, incremental ingestion | Curated datasets for reporting and analytics. |
+| Microsoft Fabric | OneLake, lakehouse, semantic modelling | Incremental ingestion and curated Power BI datasets. |
 
-The Companies House project surfaces records for human review, not findings of fraud. Performance figures are reproducible sample-data observations, not production-scale claims: SQL was measured once per version; PySpark used three runs per version.
+The performance figures above are sample-data portfolio tests, not production-scale claims.
 
-## Technical skills
+## Engineering foundations
 
 | Area | Technologies and practices |
 | --- | --- |
-| Programming and processing | Python, SQL, PySpark, Apache Spark, Spark SQL |
-| Cloud data platforms | Microsoft Azure, Azure Databricks, Microsoft Fabric, ADLS Gen2, OneLake |
-| Ingestion and orchestration | Azure Data Factory (ADF), Databricks Workflows, REST APIs, ETL/ELT, metadata-driven pipelines, incremental loading |
-| Lakehouse and modelling | Delta Lake, Medallion architecture, Delta MERGE, Kimball modelling, star schemas, SCD Types 1 and 2 |
-| Data quality and governance | Unity Catalog, data contracts, schema validation, reconciliation, access controls, monitoring and recovery |
-| Deployment and data operations | Git, Azure DevOps, Databricks Asset Bundles, CI/CD, environment-specific deployment |
-| Analytics delivery | Power BI, semantic models, Power Query, DAX and KPI reporting |
+| Cloud data platforms | Azure Databricks, Microsoft Fabric, ADLS Gen2, OneLake |
+| Programming and processing | Python, SQL, PySpark |
+| Data pipelines | Azure Data Factory (ADF), metadata-driven ETL/ELT, REST APIs, parameterised notebooks, incremental ingestion |
+| Lakehouse architecture | Delta Lake, Delta MERGE, Bronze, Silver and Gold |
+| Data modelling | Kimball dimensional modelling, star schemas, fact and dimension structures, slowly changing dimensions |
+| Data quality and governance | Unity Catalog, data contracts, automated validation, source-to-target reconciliation, least-privilege access |
+| CI/CD and reliability | Git, Azure DevOps, Databricks Asset Bundles, monitoring, rerun, rollback and recovery |
+| Analytics | Power BI, DAX, Power Query, semantic modelling, KPI reporting |
 
 ## Professional experience
 
-**Data Engineer · Quantix IT** | September 2025 – Present  
-Azure Databricks lakehouse, 14 single- and cross-domain data products, metadata-driven pipelines integrating 34+ tables from four source systems, Delta MERGE, Unity Catalog governance and controlled CI/CD across development, QA and production. Evaluated Microsoft Fabric and Azure Databricks against business requirements.
+### Quantix IT · Data Engineer
+**September 2025 – Present | United Kingdom**
 
-**Data Engineer · Riva Data** | November 2024 – September 2025  
-Cloud data integration, REST APIs, PySpark and SQL transformations, incremental processing, dimensional modelling, validation and curated reporting datasets.
+- Built and operated an Azure Databricks lakehouse across Bronze, Silver and Gold using ADLS Gen2, PySpark, SQL and Delta Lake.
+- Delivered 10 single-domain and four cross-domain data products; developed reusable ADF and Databricks workflows for 34+ tables across four source systems.
+- Implemented incremental Delta MERGE processing, SQL optimisation, dimensional modelling, data contracts, automated validation and Unity Catalog governance.
+- Automated controlled deployments across development, QA and production using Azure DevOps and Databricks Asset Bundles, including recovery controls.
+- Evaluated Azure Databricks and Microsoft Fabric, presented technical trade-offs and supported the platform decision.
 
-**Data Analyst – Catalogue Specialist · Solv** | December 2023 – October 2024  
-Power BI, DAX, Power Query and SQL reporting, KPI definitions, trend analysis and source-to-report reconciliation.
+### Riva Data · Data Engineer
+**November 2024 – September 2025 | United Kingdom**
 
-## Education and professional development
+- Developed reusable Databricks, SQL, Python and PySpark pipelines, integrating source systems and REST APIs.
+- Implemented incremental processing, reviewed execution plans and designed dimensional models.
+- Built schema, missing-value, duplicate and business-rule validation checks; delivered curated reporting datasets and Power BI dashboards.
 
-- MSc Data Analytics, De Montfort University, 2025. Solar output forecasting research using Python, XGBoost, SHAP and LIME.
-- MBA, Information Technology and Marketing, Kurukshetra University, 2023.
-- Bachelor of Computer Applications (BCA), J.K. Institute of Management Technology, 2020.
-- Databricks Academy Accreditation – Databricks Fundamentals.
+### Solv · Data Analyst – Catalogue Specialist
+**December 2023 – October 2024 | India**
 
-## Current areas of focus
+- Developed Power BI reports using DAX, Power Query and SQL to track operational and business KPIs.
+- Analysed trends, validated source data, reconciled figures and worked with business users on KPI definitions and reporting requirements.
 
-Production data platform reliability, SQL and Spark performance optimisation, incremental ingestion, lakehouse architecture, governance and repeatable deployment.
+## Education
 
-My repositories are organised around practical engineering decisions, reproducible examples and clear documentation.
+- **MSc Data Analytics** — De Montfort University (2025)
+- **MBA, Information Technology and Marketing** — Kurukshetra University (2023)
+- **Bachelor of Computer Applications (BCA)** — Kurukshetra University (KUK) (2020)
+
+## Certification
+
+- Academy Accreditation – Databricks Fundamentals
+
+---
+
+<div align="center">
+
+**Data Engineering · Lakehouse Architecture · Governance · CI/CD**
+
+[LinkedIn](https://www.linkedin.com/in/govindrajput/) · [Portfolio](https://govind-rajput-data-engin-2pwxgw4.gamma.site/)
+
+</div>
+
